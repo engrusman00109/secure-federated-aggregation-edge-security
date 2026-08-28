@@ -1,16 +1,29 @@
 # Trust as a Gate, Not a Weight
 
-**Robust Federated Aggregation for Safety-Critical Perception under Natural Heterogeneity**
+**Robust Federated Aggregation for Autonomous Vehicle Perception under Real-World Environmental Domain Shifts**
 
-Ahsan Tariq, Usman Akram
-Department of Computer Systems Engineering, The Islamia University of Bahawalpur
+**Authors:** Muhammad Usman Akram   and Ahsan tariq
+*Department of Computer Systems Engineering, The Islamia University of Bahawalpur*
 
 ---
 
-Byzantine-robust aggregation assumes that malicious updates look statistically unusual, so unusual updates should be discarded. This repository tests that assumption on a federation whose heterogeneity is **physical rather than synthetic**: clients are defined by the recorded weather and time-of-day of BDD100K driving frames, not by a Dirichlet partition over labels.
+## Abstract & Problem Statement
 
-The assumption fails in two ways, and we propose a defence that avoids both.
+Standard Byzantine-robust federated learning (FL) algorithms operate on the assumption that malicious model updates exhibit statistically anomalous distributions compared to benign ones, allowing servers to identify and discard them. However, in **on-device perception and autonomous driving applications**, edge devices experience **physical heterogeneity** (e.g., severe weather variations, day-to-night lighting transitions, and varying geographical sensor dynamics) rather than artificial label skew (such as synthetic Dirichlet partitions).
 
+Under these real-world environmental domain shifts, conventional defensive aggregation techniques fail in two critical ways:
+
+1. **False Positives:** Legitimate model updates from edge nodes operating under rare physical environments (e.g., heavy snow, fog, or low-light night driving) are incorrectly flagged as adversarial updates and discarded.
+2. **Adversarial Exploitation:** Sophisticated model poisoning attacks masked as natural physical distribution shifts successfully bypass distance- and cosine-based anomaly filters.
+
+---
+
+## Proposed Solution
+
+To resolve this trade-off, we propose a **Trust-Gated Aggregation Framework**. Instead of using soft metric weighting (which allows malicious updates to continuously degrade global model performance over multiple communication rounds), our defense establishes an absolute **Trust Gate**. 
+
+By combining local feature-map representation alignment with behavioral consistency verification, our framework reliably segregates natural environmental domain shifts from true adversarial perturbations—ensuring robust perception models for safety-critical autonomous systems.
+---
 ## Findings
 
 **1. Distance-based selection has a size bias.**
