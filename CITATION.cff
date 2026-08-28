@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Trust as a Gate, Not a Weight: Robust Federated Aggregation for Safety-Critical Perception under Natural Heterogeneity"
+authors:
+  - family-names: Tariq
+    given-names: Ahsan
+    affiliation: "The Islamia University of Bahawalpur"
+  - family-names: Akram
+    given-names: Usman
+    affiliation: "The Islamia University of Bahawalpur"
+version: 1.0.0
+date-released: 2025-08-20
+license: MIT
+keywords:
+  - federated learning
+  - Byzantine robustness
+  - model poisoning
+  - robust aggregation
+  - autonomous driving

@@ -1,0 +1,23 @@
+# Cached artefacts (regenerate with scripts/prepare_data.py)
+artifacts/
+*.npz
+*.pt
+*.pth
+
+# Datasets
+*.zip
+data/
+bdd100k/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

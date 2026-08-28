@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgfl"
+version = "1.0.0"
+description = "Trust-Gated Aggregation for robust federated perception"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Ahsan Tariq" },
+  { name = "Usman Akram" },
+]
+dependencies = [
+  "torch>=2.0", "torchvision>=0.15", "numpy>=1.24",
+  "pandas>=2.0", "scipy>=1.10", "pillow>=10.0",
+  "tqdm>=4.65", "matplotlib>=3.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
